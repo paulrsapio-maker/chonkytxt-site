@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  /* ---- Brand palette: warm-dark + cozy ------------------------------- */
+  --color-bg: #1a1714; /* warm near-black */
+  --color-surface: #211b17;
+  --color-elevated: #2a221d;
+  --color-line: #352c25;
+
+  --color-ink: #f4ecd8; /* cream — primary text */
+  --color-muted: #c4b6a0;
+  --color-faint: #8a7c6a;
+
+  --color-clay: #d97757; /* primary accent / CTA */
+  --color-clay-bright: #e89175;
+  --color-blue: #3e9ec4; /* Chonkers' eyes */
+  --color-brown: #4a3a32; /* seal-point brown */
+
+  /* ---- Type: wired from next/font in layout.tsx ---------------------- */
+  --font-pixel: var(--font-press), ui-monospace, monospace;
+  --font-mono: var(--font-vt), ui-monospace, monospace;
+
+  /* ---- Motion -------------------------------------------------------- */
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: 1.25rem; /* VT323 renders small — bump the base for readability */
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Pixel art must stay crisp, never blurred on scale */
+.pixelated {
+  image-rendering: pixelated;
+}
+
+/* Respect users who don't want motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
