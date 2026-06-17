@@ -56,13 +56,14 @@ export function Hero() {
           <p className="font-pixel text-[0.68rem] leading-relaxed tracking-[0.2em] text-clay">
             FREE · LOCAL-FIRST · OPEN SOURCE
           </p>
-          <h1 className="mt-6 font-mono text-6xl leading-[0.92] md:text-7xl">
-            Smart notes with a <span className="text-clay">cat</span> living inside them.
+          <h1 className="mt-6 font-mono text-4xl leading-[1.04] sm:text-5xl">
+            Chonky<span className="text-clay">.TXT</span>{" "}is what you&apos;d get if Sublime&nbsp;Text
+            and a <span className="text-blue">Claude</span> chat had a{" "}
+            <span className="text-clay">cat</span>.
           </h1>
           <p className="mt-6 max-w-md font-mono text-2xl leading-snug text-muted">
-            Sublime-fast plain text, plus <span className="text-blue">Chonkers</span> — an AI cat
-            (powered by Claude) who reads across all your notes, pulls out your tasks, and remembers
-            who you are.
+            Meet <span className="text-blue">Chonkers</span> — he reads across all your notes, pulls
+            out your tasks, tidies the chaos, and remembers who you are. Free, local-first, yours.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-4">

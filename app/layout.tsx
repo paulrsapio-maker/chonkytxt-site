@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://chonkytxt.ai"),
   title: "Chonky.TXT — smart notes with a cat inside",
   description:
-    "Sublime-fast plain-text notes with Chonkers, an AI cat (powered by Claude) that reads across your notes, pulls out tasks, and remembers who you are. Free, local-first, and open source.",
+    "Chonky.TXT is what you'd get if Sublime Text and a Claude chat had a cat — fast, local-first notes for macOS with Chonkers, an AI cat (powered by Claude) that reads your notes, pulls out tasks, and remembers who you are. Free and open source.",
   applicationName: "Chonky.TXT",
   authors: [{ name: "Paul" }],
   creator: "Paul",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Chonky.TXT — smart notes with a cat inside",
     description:
-      "Free, local-first notes with an AI cat named Chonkers living in the margins. Powered by Claude.",
+      "What you'd get if Sublime Text and a Claude chat had a cat. Free, local-first notes for macOS, powered by Claude.",
     url: "https://chonkytxt.ai",
     type: "website",
     siteName: "Chonky.TXT",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Chonky.TXT — smart notes with a cat inside",
-    description: "Free, local-first notes with an AI cat named Chonkers living in the margins.",
+    description: "What you'd get if Sublime Text and a Claude chat had a cat. Notes for macOS, powered by Claude.",
   },
 };
 
