@@ -4,6 +4,7 @@ import { Features } from "@/components/Features";
 import { BuiltInPublic } from "@/components/BuiltInPublic";
 import { Download } from "@/components/Download";
 import { Footer } from "@/components/Footer";
+import { ChonkersChat } from "@/components/ChonkersChat";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <BuiltInPublic />
       <Download />
       <Footer />
+      <ChonkersChat />
     </div>
   );
 }

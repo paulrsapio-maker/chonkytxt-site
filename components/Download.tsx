@@ -10,7 +10,7 @@ export function Download() {
   const reduce = useReducedMotion();
 
   return (
-    <section className="relative overflow-hidden">
+    <section id="download" className="relative overflow-hidden scroll-mt-16">
       <div className="pointer-events-none absolute top-1/2 left-1/2 h-[34rem] w-[54rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-clay/[0.07] blur-[120px]" />
 
       <div className="relative mx-auto max-w-3xl px-6 py-28 text-center md:py-36">
