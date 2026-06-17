@@ -1,4 +1,5 @@
 import { GitHubIcon } from "@/components/icons";
+import { ChonkersSleeping } from "@/components/Chonkers";
 
 const REPO = "https://github.com/paulrsapio-maker/chonkytxt";
 const RELEASE = "https://github.com/paulrsapio-maker/chonkytxt/releases/latest";
@@ -7,14 +8,8 @@ export function Footer() {
   return (
     <footer className="border-t border-line">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-6 py-10 sm:flex-row">
-        <div className="flex items-center gap-3">
-          <img
-            src="/chonkers/chonkers-sit.png"
-            alt=""
-            aria-hidden="true"
-            className="pixelated h-8 w-auto select-none"
-            draggable={false}
-          />
+        <div className="flex items-center gap-3.5">
+          <ChonkersSleeping className="h-11" />
           <span className="font-pixel text-xs text-ink">
             Chonky<span className="text-clay">.TXT</span>
           </span>

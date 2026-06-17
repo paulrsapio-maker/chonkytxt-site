@@ -1,13 +1,12 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { ChonkersIdle } from "@/components/Chonkers";
 
 const REPO = "https://github.com/paulrsapio-maker/chonkytxt";
 const RELEASE = "https://github.com/paulrsapio-maker/chonkytxt/releases/latest";
 
 export function Hero() {
-  const reduce = useReducedMotion();
-
   return (
     <section className="relative overflow-hidden">
       {/* dot-grid texture */}
@@ -96,17 +95,8 @@ export function Hero() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.7, ease: "easeOut", delay: 0.12 }}
         >
-          <div className="absolute bottom-8 h-10 w-44 rounded-[50%] bg-clay/20 blur-2xl" />
-          <motion.img
-            src="/chonkers/chonkers-sit.png"
-            alt="Chonkers, a pixel-art seal-point ragdoll cat, sitting"
-            width={320}
-            height={320}
-            className="pixelated relative w-60 max-w-full select-none md:w-80"
-            animate={reduce ? undefined : { y: [0, -12, 0] }}
-            transition={{ duration: 4.5, ease: "easeInOut", repeat: Infinity }}
-            draggable={false}
-          />
+          <div className="pointer-events-none absolute bottom-6 left-1/2 h-10 w-44 -translate-x-1/2 rounded-[50%] bg-clay/20 blur-2xl md:left-auto md:right-6 md:translate-x-0" />
+          <ChonkersIdle className="relative" />
         </motion.div>
       </main>
     </section>

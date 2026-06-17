@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { GitHubIcon } from "@/components/icons";
+import { ChonkersWalk } from "@/components/Chonkers";
 
 const REPO = "https://github.com/paulrsapio-maker/chonkytxt";
 
@@ -27,7 +28,8 @@ function pillClass(tone: Tone) {
 export function BuiltInPublic() {
   return (
     <section className="relative overflow-hidden border-y border-line bg-surface/40">
-      <div className="mx-auto max-w-6xl px-6 py-24 md:py-32">
+      <ChonkersWalk />
+      <div className="relative mx-auto max-w-6xl px-6 py-24 md:py-32">
         <div className="mx-auto max-w-2xl text-center">
           <p className="font-pixel text-[0.68rem] tracking-[0.2em] text-clay">BUILT IN PUBLIC</p>
           <h2 className="mt-6 font-mono text-5xl leading-[0.95] md:text-6xl">
